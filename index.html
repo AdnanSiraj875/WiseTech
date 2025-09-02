@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WiseTech</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    integrity="sha384-3B6NwesSXE7YJlcLI9RpRqGf2p/EgVH8BgoKTaUrmKNDkHPStTQ3EyoYjCGXaOTS" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <section id="topbar" class="mb-2 mb-lg-0 mb-sm-0 d-none d-lg-flex align-items-center pt-4 pb-2  topbar-transparent"
+    style="background: #CC0001;">
+  </section>
+  <nav class="navbar navbar-expand-lg navbar-light ">
+    <a class="navbar-brand" href="#"><img src="img/logo.png" alt="" style="width: 400px; height: 100px;"></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <div class="ms-auto">
+        <ul class="navbar-nav">
+          <li class="nav-item active">
+            <a class="nav-link" href="#">Ultrasounds <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              By Brand
+            </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+              <a class="dropdown-item" href="#">Action</a>
+              <a class="dropdown-item" href="#">Another action</a>
+              <a class="dropdown-item" href="#">Something else here</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Service & Repair</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About Us</a>
+          </li>
+          <button type="button" class="btn btn-outline-danger" id="btn">Get A Quote</button>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleCaptions" class="carousel slide mb-3" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+        aria-label="Slide 4"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="img-fluid w-100 h-100 overflow-hidden" src="img/ultra.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-block">
+          <div class="form-group has-search">
+
+            <input type="text" class="form-control" placeholder="Search Ultrasound Equipment ...">
+          </div>
+          <div class="row" style="justify-content: center;">
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  BRAND
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1 ">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  CATEGORY
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MIN YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MAX YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="img-fluid w-100 h-100 overflow-hidden" src="img/ultra.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-block">
+          <div class="form-group has-search">
+            <input type="text" class="form-control" placeholder="Search Ultrasound Equipment ...">
+          </div>
+          <div class="row" style="justify-content: center;">
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  BRAND
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1 ">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  CATEGORY
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MIN YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MAX YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="img-fluid w-100 h-100 overflow-hidden" src="img/ultra.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-block">
+          <div class="form-group has-search">
+            <input type="text" class="form-control" placeholder="Search Ultrasound Equipment ...">
+          </div>
+          <div class="row" style="justify-content: center;">
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  BRAND
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1 ">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  CATEGORY
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MIN YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MAX YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img class="img-fluid w-100 h-100 overflow-hidden" src="img/ultra.png" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-block">
+          <div class="form-group has-search">
+            <input type="text" class="form-control" placeholder="Search Ultrasound Equipment ...">
+          </div>
+          <div class="row" style="justify-content: center;">
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  BRAND
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1 ">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  CATEGORY
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MIN YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+            <div class="col-md-1">
+              <li class="nav-item dropdown mt-4">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="false" style="color: #ffff;">
+                  MAX YEAR
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                  <a class="dropdown-item" href="#">Action</a>
+                  <a class="dropdown-item" href="#">Another action</a>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+              </li>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <hr
+    style="background: radial-gradient(50% 50% at 50% 100%, #D50001 0%, rgba(66, 133, 244, 0) 100%); height: 5px; margin: auto;">
+  <section class="container">
+    <li><a href="" style="font-family: lato,sans-serif;">Recently</a></li>
+    <div class="row recent">
+      <div class="col-md-6">
+        <h2 class="h2-style">New Arraivls</h2>
+      </div>
+      <div class="col-md-6" style="text-align: end;">
+        <h4 class="h4-style">View All<i class="fa fa-caret-right" style="margin-left: 7px"></i></h4>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded card-style" href="">
+          <img src="img/1.png" alt="">
+          <br>
+          <button id="view-btn" type="button" class="btn btn-outline-danger">View Product</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded card-style" href="">
+          <img src="img/2.png" alt="">
+          <br>
+          <button id="view-btn" type="button" class="btn btn-outline-danger">View Product</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded card-style" href="">
+          <img src="img/3.png" alt="">
+          <br>
+          <button id="view-btn" type="button" class="btn btn-outline-danger">View Product</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded card-style" href="">
+          <img src="img/4.png" alt="">
+          <br>
+          <button id="view-btn" type="button" class="btn btn-outline-danger">View Product</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br><br>
+  <section class="container">
+    <div>
+      <li style="margin-bottom: 8px;"><a href="" style="font-family: lato,sans-serif; margin-bottom: 4px;">MORE
+          CATEGORIES</a></li>
+      <h2 class="h4-style">ULTRASOUND EQUIPMENT BY CATEGORIES</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n1.png" alt="">
+          <br>
+          <span class="span-heding">Primary Care</span>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n10.png" alt="" style="width: 166px; height: 166px; margin: auto;">
+          <br>
+          <span class="span-heding">Women Health</span>
+        </div>
+      </div>
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n2.png" alt="">
+          <br>
+          <span class="span-heding">General Imaging</span>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n3.png" alt="" style="width: 166px; height: 166px; margin: auto;">
+          <br>
+          <span class="span-heding">Pediatrics</span>
+        </div>
+      </div>
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n4.png" alt="">
+          <br>
+          <span class="span-heding">Point of Care</span>
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n6.png" alt="">
+          <br>
+          <span class="span-heding">Accessories</span>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n7.png" alt="" style="width: 166px; height: 166px; margin: auto;">
+          <br>
+          <span class="span-heding">Linear Probes</span>
+        </div>
+      </div>
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n5.png" alt="">
+          <br>
+          <span class="span-heding">Hospital Furniture</span>
+        </div>
+      </div>
+      <div class="col-md-3 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n9.png" alt="" style="width: 166px; height: 166px; margin: auto;">
+          <br>
+          <span class="span-heding">Endoscopy</span>
+        </div>
+      </div>
+      <div class="col-md-2 ">
+        <div class="card rounded card-styl2" href="">
+          <img src="img/n8.png" alt="">
+          <br>
+          <span class="span-heding">Cardiovascular</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br><br>
+  <section class="container">
+    <div class="row">
+      <li style="margin-bottom: 8px;"><a href="" style="font-family: lato,sans-serif;">SHOP</a></li>
+      <h2 class="h4-style">PAKISTAN’S BEST ONLINE ULTRASOUND EQUIPMENT</h2>
+      <div class="side-bar col-md-3">
+        <h3 class="agileits-sear-head" style="font-family: lato,sans-serif; font-weight: 700; font-size: 18px;">
+          Categories</h3>
+        <hr style="color: #FF0305; border: 1px solid #FF0305;">
+        <h2 class="side-head"><i class="fa-solid fa-chevron-down" style="margin-right: 6px;"></i>Accessories</h2>
+        <ul>
+          <li>
+            <a href="" class="spanS">Ultrasound Machine</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Linear Probe</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Tee Probe</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Neonatal Cardiac Probe</a>
+          </li>
+        </ul>
+        <h2 class="side-head"><i class="fa-solid fa-chevron-down" style="margin-right: 6px;"></i>Brands</h2>
+        <ul>
+          <li>
+            <a href="" class="spanS">Acuson</a>
+          </li>
+          <li>
+            <a href="" n class="spanS">Konica</a>
+          </li>
+          <li>
+            <a href="" class="spanS">GE General Electric</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Super Sonic</a>
+          </li>
+        </ul>
+        <h2 class="side-head"><i class="fa-solid fa-chevron-down" style="margin-right: 6px;"></i>Models</h2>
+        <ul>
+          <li>
+            <a href="" class="spanS">Aplio 400</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Logiq E</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Prosound SSD</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Famio 8</a>
+          </li>
+        </ul>
+        <h2 class="side-head"><i class="fa-solid fa-chevron-down" style="margin-right: 6px;"></i>Application</h2>
+        <ul>
+          <li>
+            <a href="" class="spanS">Portable</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Cardiovascular</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Primary Care</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Women Health</a>
+          </li>
+          <li>
+            <a href="" class="spanS">General Imaging</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Point of Care</a>
+          </li>
+          <li>
+            <a href="" class="spanS">Pediatrics</a>
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-9">
+        <span class="stle">Accessories > Ultrasound Machines </span>
+        <div class="product-sec1 row">
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style p-2" href="">
+              <img src="img/img1.png" alt="">
+              <h5 class="headng">HF3100 - I.C.U Bed Electric, 5 Function Column Model - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.22,227</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style bor-clr p-2" href="">
+              <img src="img/img2.png" alt="">
+              <h5 class="headng">Anesthesia Medical Equipment Bed Electric - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.17,383</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style bor-clr p-2" href="">
+              <img src="img/img3.png" alt="">
+              <h5 class="headng">Angio System Bed Electric, 5 Function Column Model - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.29,425</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="clearfix"></div>
+        </div>
+        <div class="product-sec1 row">
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style bor-clr p-2" href="">
+              <img src="img/img4.png" alt="">
+              <h5 class="headng">Digital Medical thermometer, 5 Function Column Model - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.2,432</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style bor-clr p-2" href="">
+              <img src="img/img5.png" alt="">
+              <h5 class="headng">C-Arm I.C.U Bed Electric, 5 Function Column Model - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.12,253</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="col-md-4 product-men">
+            <div class="card rounded card-style bor-clr p-2" href="">
+              <img src="img/img6.png" alt="">
+              <h5 class="headng">Cyberknife Treatment System, 5 Function Column Model - With Weighing Scale</h5>
+              <span class="stock">Availability : In Stock</span>
+              <span class="pric">Rs.45,234</span>
+              <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+                  style="margin-right: 7px"></i>Add To
+                Cart</button>
+            </div>
+          </div>
+          <div class="clearfix"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br><br>
+  <section class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h2 class="h2-style" style="font-size: 38px !important;">Ultrasound Manufacturers</h2>
+      </div>
+      <div class="col-md-6">
+        <div class="btn-group">
+          <button type="button" class="btn btn-lg select  dropdown-toggle dropdown-toggle-split" data-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            Select Manufacturer...
+          </button>
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="#">Action</a>
+            <a class="dropdown-item" href="#">Another action</a>
+            <a class="dropdown-item" href="#">Something else here</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="#">Separated link</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row hg align-items-center">
+      <div class="col-md-3"><img src="img/m1.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m9.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m5.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m14.png" alt=""></div>
+    </div>
+    <div class="row img-stle">
+      <div class="col-md-3"><img src="img/m10.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m2.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m16.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m6.png" alt=""></div>
+    </div>
+    <div class="row img-stle">
+      <div class="col-md-3"><img src="img/m8.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m3.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m7.png" alt=""></div>
+      <div class="col-md-3"><img src="img/m4.png" alt=""></div>
+    </div>
+    <div class="row img-stle">
+      <div class="col-md-4"><img src="img/m11.png" alt=""></div>
+      <div class="col-md-4"><img src="img/m13.png" alt=""></div>
+      <div class="col-md-4"><img src="img/m15.png" alt=""></div>
+    </div>
+  </section>
+  <br><br>
+  <section class="container">
+    <div class="row">
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded  p-2" href="" style="border: none;">
+          <img src="img/l1.png" alt="">
+          <h5 class="headng">Cyberknife Treatment System, 5 Function Column Model - With Weighing Scale</h5>
+          <span class="stock">Availability : In Stock</span>
+          <span class="pric">Rs.45,234</span>
+          <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+              style="margin-right: 7px"></i>Add To
+            Cart</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded p-2" href="" style="border: none;">
+          <img src="img/l2.png" alt="">
+          <h5 class="headng">Angio System Bed Electric, 5 Function Column Model - With Weighing Scale</h5>
+          <span class="stock">Availability : In Stock</span>
+          <span class="pric">Rs.29,425</span>
+          <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+              style="margin-right: 7px"></i>Add To
+            Cart</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded  p-2" href="" style="border: none;">
+          <img src="img/l3.png" alt="">
+          <h5 class="headng">C-Arm I.C.U Bed Electric, 5 Function Column Model - With Weighing Scale</h5>
+          <span class="stock">Availability : In Stock</span>
+          <span class="pric">Rs.12,253</span>
+          <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+              style="margin-right: 7px"></i>Add To
+            Cart</button>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <div class="card rounded  p-2" href="" style="border: none;">
+          <img src="img/l4.png" alt="">
+          <h5 class="headng">Digital Medical thermometer, 5 Function Column Model - With Weighing Scale</h5>
+          <span class="stock">Availability : In Stock</span>
+          <span class="pric">Rs.2,432</span>
+          <button class="cart-btn btn btn-outline-danger"><i class="fas fa-shopping-cart"
+              style="margin-right: 7px"></i>Add To
+            Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <br><br>
+  <footer class="footer">
+    <div class="row" style="margin: 0 16px;">
+      <div class="col-md-3" style="padding: 36px 2px;">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="img/logo.png" alt="" style="width: 60%; height: 80px;">
+        </a>
+        <div class="social-links d-flex mt-4 ">
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-md-3" style="padding: 36px 2px;">
+        <h4 class="fotr-hed">INFORMATION</h4>
+        <ul>
+          <li><a class="footer-links" href="#">Home</a></li>
+          <li><a class="footer-links" href="#">FAQ</a></li>
+          <li><a class="footer-links" href="#">Blog</a></li>
+          <li><a class="footer-links" href="#">Contact Us</a></li>
+          <li><a class="footer-links" href="#">About Us</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3" style="padding: 36px 2px;">
+        <h4 class="fotr-hed">CATEGORIES</h4>
+        <ul>
+          <li><a class="footer-links" href="#">Accessories</a></li>
+          <li><a class="footer-links" href="#">Brands</a></li>
+          <li><a class="footer-links" href="#">Device</a></li>
+          <li><a class="footer-links" href="#">USG Application</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3" style="padding: 36px 2px;">
+        <h4 class="fotr-hed">CONTACT</h4>
+        <p>A108 Adam Street</p>
+        <p><strong>Phone:</strong> <span>064-6543289</span></p>
+        <p><strong>Email:</strong> <span>info@example.com</span></p>
+      </div>
+      <hr
+        style="background: radial-gradient(50% 50% at 50% 100%, #D50001 0%, rgba(66, 133, 244, 0) 100%); height: 5px; margin: auto;">
+      <p class="text-center footer-links mt-4">&copy; 2023 Wise Tech Services. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
